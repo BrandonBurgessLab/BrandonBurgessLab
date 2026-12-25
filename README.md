@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi everyone, I'm BrandonBurgessLab
 
-<!--
-**BrandonBurgessLab/BrandonBurgessLab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Game developer. Making bits behave.
 
-Here are some ideas to get you started:
+**Toolbox:** `Go & PostgreSQL` · `Zig` · `PHP` · `JavaScript & Node.js` · `Bash`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Beyond code
+
+- Never far from jazz
+- A firm believer in good documentation
+
+### What I'm up to
+
+- 🔨 Building my dotfiles
+- 🧪 Exploring self-hosting
+- 📚 Learning Ruby and Haskell
+
+### Quick intro
+
+- 📍 Based in Minneapolis
+- 🔭 Currently building my dotfiles
+- 🎯 Interested in performance and databases
+- 🗣️ Native Croatian, conversational Mandarin
+
+_Always happy to talk shop._
